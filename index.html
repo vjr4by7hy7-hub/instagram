@@ -25,16 +25,75 @@
   }
 
   body{
-    background:
-      radial-gradient(600px 400px at 50% -10%, var(--bg-glow), transparent 70%),
-      var(--bg);
+    background: var(--bg);
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     color: var(--text-primary);
+    min-height: 100vh;
+  }
+
+  .page{
+    display: flex;
+    min-height: 100vh;
+  }
+
+  .showcase{
+    display: none;
+    flex: 1.2;
+    flex-direction: column;
+    justify-content: center;
+    padding: 64px;
+    background:
+      radial-gradient(700px 500px at 20% 20%, var(--bg-glow), transparent 65%),
+      var(--bg);
+  }
+
+  .showcase .mark{
+    margin-bottom: 40px;
+  }
+
+  .showcase h1{
+    font-size: 34px;
+    line-height: 1.25;
+    font-weight: 700;
+    max-width: 480px;
+    margin: 0;
+  }
+
+  .showcase h1 .highlight{
+    background: linear-gradient(90deg, var(--accent-b), var(--accent-c));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .showcase .float-card{
+    margin-top: 56px;
+    width: 220px;
+    height: 260px;
+    border-radius: 22px;
+    background: linear-gradient(160deg, var(--accent-a), var(--accent-b) 60%, var(--accent-c));
+    box-shadow: 0 30px 80px -20px rgba(124,92,255,0.4);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .showcase .float-card::after{
+    content: '';
+    position: absolute;
+    inset: 14px;
+    border: 1.5px solid rgba(255,255,255,0.35);
+    border-radius: 14px;
+  }
+
+  .auth{
+    flex: 1;
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 100vh;
     padding: 24px;
+    background:
+      radial-gradient(600px 400px at 50% -10%, var(--bg-glow), transparent 70%),
+      var(--bg);
   }
 
   .screen{
@@ -43,6 +102,12 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+  }
+
+  @media (min-width: 900px){
+    .showcase{ display: flex; }
+    .auth .lang{ display: none; }
+    .auth .mark{ display: none; }
   }
 
   .lang{
@@ -174,30 +239,42 @@
 </head>
 <body>
 
-<div class="screen">
-  <div class="lang">Français (FR)</div>
+<div class="page">
 
-  <div class="mark"></div>
-
-  <form onsubmit="event.preventDefault();">
-    <input class="field" type="text" placeholder="Nom d'utilisateur, e-mail ou téléphone" autocomplete="username">
-    <input class="field" type="password" placeholder="Mot de passe" autocomplete="current-password">
-    <button class="submit" type="submit">Se connecter</button>
-  </form>
-
-  <button class="forgot" type="button">Mot de passe oublié ?</button>
-
-  <div class="spacer"></div>
-
-  <button class="create" type="button">Créer un compte</button>
-
-  <div class="brand">
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-      <path d="M4 8a4 4 0 1 1 8 0 4 4 0 0 1-8 0Z" stroke="currentColor" stroke-width="1.3"/>
-      <path d="M2 8h3M11 8h3" stroke="currentColor" stroke-width="1.3"/>
-    </svg>
-    Halo
+  <div class="showcase">
+    <div class="mark"></div>
+    <h1>Retrouvez vos proches<br>autour de ce qui compte <span class="highlight">vraiment</span>.</h1>
+    <div class="float-card"></div>
   </div>
+
+  <div class="auth">
+    <div class="screen">
+      <div class="lang">Français (FR)</div>
+
+      <div class="mark"></div>
+
+      <form onsubmit="event.preventDefault();">
+        <input class="field" type="text" placeholder="Nom d'utilisateur, e-mail ou téléphone" autocomplete="username">
+        <input class="field" type="password" placeholder="Mot de passe" autocomplete="current-password">
+        <button class="submit" type="submit">Se connecter</button>
+      </form>
+
+      <button class="forgot" type="button">Mot de passe oublié ?</button>
+
+      <div class="spacer"></div>
+
+      <button class="create" type="button">Créer un compte</button>
+
+      <div class="brand">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M4 8a4 4 0 1 1 8 0 4 4 0 0 1-8 0Z" stroke="currentColor" stroke-width="1.3"/>
+          <path d="M2 8h3M11 8h3" stroke="currentColor" stroke-width="1.3"/>
+        </svg>
+        Halo
+      </div>
+    </div>
+  </div>
+
 </div>
 
 </body>
