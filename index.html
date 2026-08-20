@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ma page de test</title>
+</head>
+
+<body>
+    <h1>Ma page fonctionne !</h1>
+
+    <p>Ceci est ma page de cybersécurité de test.</p>
+
+    <form id="test">
+        <input type="text" placeholder="Identifiant de test">
+        <br><br>
+
+        <input type="password" placeholder="Mot de passe de test">
+        <br><br>
+
+        <button type="submit">Tester</button>
+    </form>
+
+    <p id="resultat"></p>
+
+    <script>
+        document.getElementById("test").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("resultat").textContent =
+                "Simulation terminée : aucune donnée n'a été enregistrée.";
+        });
+    </script>
+</body>
+</html>
