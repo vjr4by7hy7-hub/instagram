@@ -1,23 +1,204 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <title>Ma page de test</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Halo — Connexion</title>
+<style>
+  :root{
+    --bg: #12161c;
+    --bg-glow: #1c2230;
+    --card-border: #2a303c;
+    --text-primary: #eef1f6;
+    --text-muted: #8b93a3;
+    --accent-a: #7c5cff;
+    --accent-b: #ff5ca8;
+    --accent-c: #ffb648;
+    --focus: #7c5cff;
+  }
+
+  *{ box-sizing: border-box; }
+
+  html, body{
+    height: 100%;
+    margin: 0;
+  }
+
+  body{
+    background:
+      radial-gradient(600px 400px at 50% -10%, var(--bg-glow), transparent 70%),
+      var(--bg);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+  }
+
+  .screen{
+    width: 100%;
+    max-width: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .lang{
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+    letter-spacing: 0.02em;
+  }
+
+  .mark{
+    width: 84px;
+    height: 84px;
+    border-radius: 24px;
+    margin-bottom: 44px;
+    position: relative;
+    background: conic-gradient(from 210deg, var(--accent-a), var(--accent-b), var(--accent-c), var(--accent-a));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 60px -10px rgba(124,92,255,0.45);
+  }
+
+  .mark::before{
+    content:'';
+    position: absolute;
+    inset: 3px;
+    border-radius: 21px;
+    background: var(--bg);
+  }
+
+  .mark::after{
+    content:'';
+    position: relative;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: conic-gradient(from 210deg, var(--accent-a), var(--accent-b), var(--accent-c), var(--accent-a));
+  }
+
+  form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .field{
+    width: 100%;
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid var(--card-border);
+    background: rgba(255,255,255,0.02);
+    color: var(--text-primary);
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+
+  .field::placeholder{
+    color: var(--text-muted);
+  }
+
+  .field:focus{
+    border-color: var(--focus);
+    background: rgba(124,92,255,0.06);
+  }
+
+  .submit{
+    margin-top: 6px;
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--accent-a), #6a4bff);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: filter 0.15s ease, transform 0.05s ease;
+  }
+
+  .submit:hover{ filter: brightness(1.08); }
+  .submit:active{ transform: scale(0.99); }
+
+  .forgot{
+    margin-top: 22px;
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .forgot:hover{ color: var(--text-primary); }
+
+  .spacer{ flex: 1; min-height: 60px; }
+
+  .create{
+    width: 100%;
+    padding: 15px;
+    border-radius: 999px;
+    border: 1px solid var(--card-border);
+    background: transparent;
+    color: var(--text-primary);
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+
+  .create:hover{
+    border-color: var(--accent-a);
+    background: rgba(124,92,255,0.06);
+  }
+
+  .brand{
+    margin-top: 28px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-muted);
+    font-size: 13px;
+    letter-spacing: 0.02em;
+  }
+
+  .brand svg{ opacity: 0.7; }
+</style>
 </head>
+<body>
 
-</body>
-</html><div class="x9f619 x1n2onr6 x1ja2u2z" style="--fds-black: black;--fds-black-alpha-05: rgba(0, 0, 0, 0.05);--fds-black-alpha-10: rgba(0, 0, 0, 0.1);--fds-black-alpha-15: rgba(0, 0, 0, 0.15);--fds-black-alpha-20: rgba(0, 0, 0, 0.2);--fds-black-alpha-30: rgba(0, 0, 0, 0.3);--fds-black-alpha-40: rgba(0, 0, 0, 0.4);--fds-black-alpha-50: rgba(0, 0, 0, 0.5);--fds-black-alpha-60: rgba(0, 0, 0, 0.6);--fds-black-alpha-80: rgba(0, 0, 0, 0.8);--fds-blue-05: black;--fds-blue-30: black;--fds-blue-40: black;--fds-blue-60: black;--fds-blue-70: black;--fds-blue-80: black;--fds-button-text: black;--fds-comment-background: black;--fds-dark-mode-gray-35: black;--fds-dark-mode-gray-50: black;--fds-dark-mode-gray-70: black;--fds-dark-mode-gray-80: black;--fds-dark-mode-gray-90: black;--fds-dark-mode-gray-100: black;--fds-gray-00: black;--fds-gray-05: black;--fds-gray-10: black;--fds-gray-20: black;--fds-gray-25: black;--fds-gray-30: black;--fds-gray-45: black;--fds-gray-70: black;--fds-gray-80: black;--fds-gray-90: black;--fds-gray-100: black;--fds-green-55: black;--fds-green-60: #31A73B;--fds-green-65: black;--fds-highlight: black;--fds-highlight-cell-background: black;--fds-primary-icon: white;--fds-primary-text: white;--fds-red-55: black;--fds-soft: cubic-bezier(.08,.52,.52,1);--fds-spectrum-aluminum-tint-70: black;--fds-spectrum-blue-gray-tint-70: black;--fds-spectrum-cherry: black;--fds-spectrum-cherry-tint-70: black;--fds-spectrum-grape-tint-70: black;--fds-spectrum-grape-tint-90: black;--fds-spectrum-lemon-dark-1: black;--fds-spectrum-lemon-tint-70: black;--fds-spectrum-lime: black;--fds-spectrum-lime-tint-70: black;--fds-spectrum-orange-tint-70: black;--fds-spectrum-orange-tint-90: black;--fds-spectrum-seafoam-tint-70: black;--fds-spectrum-slate-dark-2: black;--fds-spectrum-slate-tint-70: black;--fds-spectrum-teal: black;--fds-spectrum-teal-dark-1: black;--fds-spectrum-teal-dark-2: black;--fds-spectrum-teal-tint-70: black;--fds-spectrum-teal-tint-90: black;--fds-spectrum-tomato: black;--fds-spectrum-tomato-tint-30: black;--fds-spectrum-tomato-tint-90: black;--fds-strong: cubic-bezier(.12,.8,.32,1);--fds-unified-blue-35: black;--fds-unified-gray-20: black;--fds-white: black;--fds-white-alpha-05: rgba(255, 255, 255, 0.05);--fds-white-alpha-10: rgba(255, 255, 255, 0.1);--fds-white-alpha-20: rgba(255, 255, 255, 0.2);--fds-white-alpha-30: rgba(255, 255, 255, 0.3);--fds-white-alpha-40: rgba(255, 255, 255, 0.4);--fds-white-alpha-50: rgba(255, 255, 255, 0.5);--fds-white-alpha-60: rgba(255, 255, 255, 0.6);--fds-white-alpha-80: rgba(255, 255, 255, 0.8);--fds-yellow-20: black;--accent: #F2F4F6;--always-white: #FFFFFF;--always-black: #000000;--always-dark-gradient: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.6));--always-dark-overlay: rgba(0, 0, 0, 0.4);--always-light-overlay: rgba(255, 255, 255, 0.4);--always-gray-40: #65676B;--always-gray-75: #BCC0C4;--always-gray-95: #F0F2F5;--attachment-footer-background: rgba(255, 255, 255, 0.1);--background-deemphasized: #111112;--badge-background-color-blue: var(--accent);--badge-background-color-dark-gray: var(--secondary-icon);--badge-background-color-gray: var(--disabled-icon);--badge-background-color-green: var(--positive);--badge-background-color-light-blue: var(--highlight-bg);--badge-background-color-red: var(--notification-badge);--badge-background-color-yellow: var(--base-lemon);--base-blue: #1877F2;--base-cherry: #F3425F;--base-grape: #9360F7;--base-lemon: #F7B928;--base-lime: #45BD62;--base-pink: #FF66BF;--base-seafoam: #54C7EC;--base-teal: #2ABBA7;--base-tomato: #FB724B;--text-badge-info-background: #14367E;--text-badge-success-background: #154321;--text-badge-attention-background: #5B2F05;--text-badge-critical-background: #73161A;--blue-link: #4BA9FE;--border-focused: #AAAFB5;--card-background: #1F1F22;--card-background-flat: #1F1F22;--comment-background: rgba(255, 255, 255, 0.1);--comment-footer-background: #4E4F50;--dataviz-primary-1: rgb(0,174,143);--dataviz-blue-primary: #1D85FC;--dataviz-blue-secondary: #EBF5FF;--dataviz-orange: #D06C14;--disabled-button-background: rgba(255, 255, 255, 0.2);--disabled-button-text: rgba(255, 255, 255, 0.3);--disabled-icon: #666A72;--disabled-text: #666A72;--divider: #494D53;--divider-on-color: #3E4042;--event-date: #FB7D87;--fb-wordmark: #FFFFFF;--fb-logo: #0866FF;--filter-accent: invert(40%) sepia(52%) saturate(200%) saturate(200%) saturate(200%) saturate(189%) hue-rotate(191deg) brightness(103%) contrast(102%);--filter-always-white: invert(100%);--filter-disabled-icon: invert(100%) opacity(30%);--filter-placeholder-icon: invert(59%) sepia(11%) saturate(200%) saturate(135%) hue-rotate(176deg) brightness(96%) contrast(94%);--filter-primary-accent: invert(40%) sepia(52…69, 254, 0.15);--progress-ring-on-ghost-secondary-button-progress: #F2F4F6;--progress-ring-on-ghost-secondary-button-track: rgba(242, 244, 246, 0.15);--progress-ring-on-neutral-background-progress: #F2F4F6;--progress-ring-on-neutral-background-track: #666A72;--progress-ring-on-outline-destructive-button-progress: #FB7D87;--progress-ring-on-outline-destructive-button-track: #73161A;--progress-ring-on-outline-primary-button-progress: #4BA9FE;--progress-ring-on-outline-primary-button-track: #434648;--progress-ring-on-outline-secondary-button-progress: #F2F4F6;--progress-ring-on-outline-secondary-button-track: #434648;--progress-ring-on-primary-button-progress: #F2F4F6;--progress-ring-on-primary-button-track: rgba(242, 244, 246, 0.15);--progress-ring-on-primary-destructive-button-progress: #FE9DA6;--progress-ring-on-primary-destructive-button-track: #210B0B;--progress-ring-on-primary-on-media-button-track: rgba(17, 17, 18, 0.15);--progress-ring-on-secondary-button-track: rgba(242, 244, 246, 0.15);--progress-ring-on-secondary-on-media-button-track: rgba(242, 244, 246, 0.15);--progress-ring-on-tonal-destructive-button-progress: #FE9DA6;--progress-ring-on-tonal-destructive-button-track: #73161A;--progress-ring-on-tonal-primary-button-progress: #78BEFF;--progress-ring-on-tonal-primary-button-track: #14367E;--screen-header-height: 0px;--screen-main-header-height: 77px;--screen-side-panel-width-medium: 360px;--screen-side-panel-width-small: 280px;--secondary-button-background-experimental-v1: #28292C;--secondary-button-background-on-color: #1F1F22;--secondary-button-background-on-media: #111112;--secondary-button-icon-on-color: #FFFFFF;--secondary-button-icon-on-media: #F2F4F6;--secondary-button-text-on-color: #FFFFFF;--secondary-button-text-on-media: #F2F4F6;--secondary-button-text-variant-3: #B2B8BE;--secondary-destructive-button-background: rgba(31, 31, 34, 0.2);--secondary-destructive-button-icon: #FB7D87;--secondary-destructive-button-stroke: #FB7D87;--secondary-destructive-button-text: #FB7D87;--secondary-label-emphasized-font-family: Optimistic;--secondary-label-emphasized-font-size: 0.8125rem;--secondary-label-emphasized-font-stretch: 100%;--secondary-label-emphasized-font-weight: 700;--secondary-label-emphasized-line-height: 1.3077;--secondary-label-font-family: Optimistic;--secondary-label-font-size: 0.8125rem;--secondary-label-font-stretch: 100%;--secondary-label-font-weight: 500;--secondary-label-line-height: 1.3077;--slider-handle: #0082FB;--slider-handle-disabled: #666A72;--slider-label-padding-vertical: 12px;--slider-track-filled: #0082FB;--slider-track-filled-disabled: #666A72;--slider-track-unfilled: #666A72;--slider-track-unfilled-disabled: #494D53;--tertiary-label-font-family: Optimistic;--tertiary-label-font-size: 0.6875rem;--tertiary-label-font-stretch: 100%;--tertiary-label-font-weight: 500;--tertiary-label-line-height: 1.4545;--text-badge-cancelled-background: #50545B;--text-badge-neutral-background: #393A40;--text-badge-pending-background: #3D2A82;--text-input-dense-height: 44px;--text-input-helper-text-inline-end: 16px;--text-input-label-top: 18px;--text-input-min-height: 60px;--tile-tonal-container-background-blue: #081123;--tile-tonal-container-background-elevated: #28292C;--tile-tonal-container-background-green: #051509;--tile-tonal-container-background-orange: #200C06;--tile-tonal-container-background-purple: #120E25;--tile-tonal-container-background-rose: #200B11;--tile-tonal-container-background-teal: #021419;--tile-tonal-container-background-yellow: #1D0E05;--tile-tonal-icon-blue: #0082FB;--tile-tonal-icon-container-background-blue: #182849;--tile-tonal-icon-container-background-elevated: #28292C;--tile-tonal-icon-container-background-green: #102F19;--tile-tonal-icon-container-background-orange: #461D0E;--tile-tonal-icon-container-background-purple: #292448;--tile-tonal-icon-container-background-rose: #471A23;--tile-tonal-icon-container-background-teal: #0A2D34;--tile-tonal-icon-container-background-yellow: #422005;--tile-tonal-icon-green: #0B991F;--tile-tonal-icon-orange: #D66100;--tile-tonal-icon-purple: #856CFF;--tile-tonal-icon-rose: #F63368;--tile-tonal-icon-teal: #0C9293;--tile-tonal-icon-yellow: #B47700;--tile-tonal-text-blue: #0082FB;--tile-tonal-text-green: #0B991F;--tile-tonal-text-orange: #D66100;--tile-tonal-text-purple: #856CFF;--tile-tonal-text-rose: #F63368;--tile-tonal-text-teal: #0C9293;--tile-tonal-text-yellow: #B47700;--toast-text-web: #FFFFFF;--toggle-off-icon: #7E848D;--toggle-on-icon: #0082FB;--tooltip-padding-horizontal: 16px;--tooltip-padding-vertical: 16px;--ui-background: #111112;--variant-1-input-field-experimental: #E7EAED;--variant-3-input-field-secondary-experimental: rgba(0, 130, 251, 0.4);--variants-input-field-blue-experimental: #0082FB;">
-    </form>
+<div class="screen">
+  <div class="lang">Français (FR)</div>
 
-    <p id="resultat"></p>
+  <div class="mark"></div>
 
-    <script>
-        document.getElementById("test").addEventListener("submit", function(event) {
-            event.preventDefault();
+  <form onsubmit="event.preventDefault();">
+    <input class="field" type="text" placeholder="Nom d'utilisateur, e-mail ou téléphone" autocomplete="username">
+    <input class="field" type="password" placeholder="Mot de passe" autocomplete="current-password">
+    <button class="submit" type="submit">Se connecter</button>
+  </form>
 
-            document.getElementById("resultat").textContent =
-                "Simulation terminée : aucune donnée n'a été enregistrée.";
-        });
-    </script>
+  <button class="forgot" type="button">Mot de passe oublié ?</button>
+
+  <div class="spacer"></div>
+
+  <button class="create" type="button">Créer un compte</button>
+
+  <div class="brand">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+      <path d="M4 8a4 4 0 1 1 8 0 4 4 0 0 1-8 0Z" stroke="currentColor" stroke-width="1.3"/>
+      <path d="M2 8h3M11 8h3" stroke="currentColor" stroke-width="1.3"/>
+    </svg>
+    Halo
+  </div>
+</div>
+
 </body>
 </html>
